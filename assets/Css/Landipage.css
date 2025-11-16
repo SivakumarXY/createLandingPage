@@ -1,0 +1,194 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+
+  margin: 0;
+  padding: 0;
+   background: url(../Css/Images/psychedelic-paper-shapes-with-copy-space.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 100vh;
+   background-attachment: fixed;
+}
+
+header{
+
+    margin: 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+
+.logImage{
+
+    object-fit: cover;
+    margin-left: 10px;
+    height: 50px;
+    width: 100px;
+    border-radius: 5px;
+    
+}
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    color: white;
+    
+}
+
+li{
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button{
+
+    border-radius: 10px;
+    padding: 10px;
+    width: 100px;
+    background-color:  #F5F5F5;
+    color:#333;
+    margin-left: 140px;
+}
+
+.htmlImage{
+
+    height: 300px;
+    width: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+main{
+
+    margin-left: 200px;
+    
+}
+
+main h2{
+    font-size: 35px;
+    margin-left: 30px;
+}
+
+main img{
+
+    margin-top: 10px;
+}
+
+main p{
+
+    font-size: 20px;
+
+
+}
+
+
+footer h4{
+
+    font-size: 25px;
+}
+
+.footContainer{
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.mainContents{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 70px;
+}
+
+.CyberDudeDetails{
+
+    margin-left: 130px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 3px solid #f3f3f3;
+    border-radius: 10px;
+padding: 5px;
+color: white;
+position: sticky;
+top: 0; 
+   
+}
+
+.courseInsturector{
+
+    height: 200px;
+    width:  200px;
+    border-radius: 100%;
+    margin-left: 100px;
+
+}
+
+.fa-solid.fa-bars {
+    display: none;
+}
+
+
+
+
+/* Media Quries */
+
+@media(min-width: 0px) and (max-width: 600px) {
+    
+    ul{
+
+        display: none;
+
+    }
+
+    main{
+
+        margin-left: 10px;
+        margin-top: 150px;
+    }
+
+    .htmlImage{
+
+        height: 200px;
+        width: 300px;
+        margin-right: 100px;
+        margin-left: 50px;
+    }
+
+
+
+    .CyberDudeDetails{
+
+        display: none;
+    }
+
+    .footContainer{
+margin-left: 50px;
+font-size: 5px;
+    }
+
+.fa-solid.fa-bars {
+    display: block;
+}
+}
+
